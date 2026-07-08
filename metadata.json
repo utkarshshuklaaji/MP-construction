@@ -1,0 +1,8 @@
+{
+  "name": "MP Construction",
+  "description": "Professional home construction, architectural design, and custom building services. Estimate construction costs, plan structural layouts, and schedule virtual surveys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
